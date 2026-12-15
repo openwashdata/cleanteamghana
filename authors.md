@@ -40,3 +40,20 @@ Schöbitz L (2026). “cleanteamghana: Clean Team Ghana.”
       keywords = {open data,washdata,container-based sanitation,Ghana,container-based-sanitation,ghana,open-data,openwashdata,r,sanitation},
       version = {0.0.2},
     }
+
+Tidwell J, Nyarko K, Ross I, Dwumfour-Asare B, Scott P (2022).
+“Evaluation of user experiences for the Clean Team Ghana container-based
+sanitation service in Kumasi, Ghana.” *Journal of Water, Sanitation and
+Hygiene for Development*, **12**(3), 336–346.
+[doi:10.2166/washdev.2022.013](https://doi.org/10.2166/washdev.2022.013).
+
+    @Article{tidwell_etall:2022,
+      title = {Evaluation of user experiences for the Clean Team Ghana container-based sanitation service in Kumasi, Ghana},
+      author = {James B. Tidwell and Kwabena B. Nyarko and Ian Ross and Bismark Dwumfour-Asare and Pippa Scott},
+      year = {2022},
+      journal = {Journal of Water, Sanitation and Hygiene for Development},
+      volume = {12},
+      number = {3},
+      pages = {336--346},
+      doi = {10.2166/washdev.2022.013},
+    }
