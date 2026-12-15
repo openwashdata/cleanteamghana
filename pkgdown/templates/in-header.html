@@ -76,13 +76,34 @@
   "publisher": {
     "@type": "Organization",
     "name": "openwashdata",
-    "url": "https://openwashdata.org"
+    "url": "https://openwashdata.org",
+    "parentOrganization": {
+      "@type": "Organization",
+      "name": "Global Health Engineering",
+      "url": "https://ghe.ethz.ch/",
+      "parentOrganization": {
+        "@type": "Organization",
+        "@id": "https://ror.org/03zqk4w67",
+        "name": "Institute of Design, Materials and Fabrication",
+        "parentOrganization": {
+          "@type": "Organization",
+          "@id": "https://ror.org/05a28rw58",
+          "name": "ETH Zurich"
+        }
+      }
+    }
   },
   "includedInDataCatalog": {
     "@type": "DataCatalog",
     "name": "openwashdata",
     "url": "https://openwashdata.org/pages/gallery/data/"
   },
+  "spatialCoverage": {
+    "@type": "Place",
+    "name": "Kumasi, Ghana"
+  },
+  "temporalCoverage": "2019-06-13/2020-01-24",
+  "isBasedOn": ["https://doi.org/10.2166/washdev.2022.013"],
   "variableMeasured": [
     {
       "@type": "PropertyValue",
@@ -730,13 +751,13 @@
       "@type": "DataDownload",
       "name": "cleanteamghana.csv",
       "encodingFormat": "text/csv",
-      "contentUrl": "https://raw.githubusercontent.com/openwashdata/cleanteamghana/main/inst/extdata/cleanteamghana.csv"
+      "contentUrl": "https://raw.githubusercontent.com/openwashdata/cleanteamghana/v0.0.2/inst/extdata/cleanteamghana.csv"
     },
     {
       "@type": "DataDownload",
       "name": "cleanteamghana.xlsx",
       "encodingFormat": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
-      "contentUrl": "https://raw.githubusercontent.com/openwashdata/cleanteamghana/main/inst/extdata/cleanteamghana.xlsx"
+      "contentUrl": "https://raw.githubusercontent.com/openwashdata/cleanteamghana/v0.0.2/inst/extdata/cleanteamghana.xlsx"
     }
   ]
 }

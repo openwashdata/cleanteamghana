@@ -1,0 +1,57 @@
+{
+  "title": "Clean Team Ghana",
+  "description": "<p>This package compiles user experience data for the Clean Team Ghana container-based sanitation service in Kumasi, Ghana.<\/p><p>Explore the data on a curated website: <a href=\"https://openwashdata.github.io/cleanteamghana/\">https://openwashdata.github.io/cleanteamghana/<\/a><\/p>",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "Skorik, Sophia",
+      "orcid": "0009-0001-4755-1649"
+    },
+    {
+      "name": "Tidwell, James Benjamin",
+      "orcid": "0000-0001-5868-6584"
+    },
+    {
+      "name": "Nyarko, Kwabena Biritwum",
+      "orcid": "0000-0002-6544-6711"
+    },
+    {
+      "name": "Ross, Ian",
+      "orcid": "0000-0002-2218-5400"
+    },
+    {
+      "name": "Dwumfour-Asare, Bismark",
+      "orcid": "0000-0002-6493-3892"
+    },
+    {
+      "name": "Pippa, Scott"
+    },
+    {
+      "name": "Schöbitz, Lars",
+      "orcid": "0000-0003-2196-5015"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": ["open data", "washdata", "container-based sanitation", "Ghana"],
+  "version": "0.0.2",
+  "communities": [
+    {
+      "identifier": "openwashdata"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/openwashdata/cleanteamghana",
+      "relation": "isSupplementTo"
+    },
+    {
+      "identifier": "https://openwashdata.github.io/cleanteamghana/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "10.2166/washdev.2022.013",
+      "relation": "isDerivedFrom"
+    }
+  ]
+}
